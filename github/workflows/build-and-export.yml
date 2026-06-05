@@ -1,0 +1,71 @@
+name: Build and Export PDF + Social Pack
+
+on:
+  push:
+    paths:
+      - 'content/**'
+      - 'design/**'
+      - 'scripts/**'
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-luatex inkscape imagemagick poppler-utils zip
+
+      - name: Build investor PDF
+        run: |
+          chmod +x scripts/build-pdf.sh || true
+          ./scripts/build-pdf.sh
+
+      - name: Convert PDF to PNG (preview)
+        run: |
+          mkdir -p final/preview
+          pdftoppm -f 1 -l 1 -png -rx 300 -ry 300 final/INVESTOR_EXECUTIVE_SUMMARY.pdf final/preview/INVESTOR_SUMMARY
+
+      - name: Export social SVG masters to PNG variants
+        run: |
+          mkdir -p social-pack/masters
+          mkdir -p social-pack/web
+          for svg in design/social-src/*.svg; do
+            name=$(basename "$svg" .svg)
+            inkscape "$svg" --export-width=3000 --export-filename="social-pack/masters/${name}_master.png" || true
+            inkscape "$svg" --export-width=2000 --export-filename="social-pack/web/${name}_1200x630.png" || true
+            inkscape "$svg" --export-width=1080 --export-filename="social-pack/web/${name}_1080x1080.png" || true
+            inkscape "$svg" --export-height=1920 --export-filename="social-pack/web/${name}_1080x1920.png" || true
+          done
+
+      - name: Add captions and credits to social-pack
+        run: |
+          cp SOCIAL_TEASER_PACK_SPEC.md social-pack/ || true
+          cp ARTISTIC_PDF_GUIDE_FULL.md social-pack/ || true
+
+      - name: Zip social pack
+        run: |
+          cd social-pack || true
+          zip -r ../social-pack.zip . || true
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: investor-pdf
+          path: final/INVESTOR_EXECUTIVE_SUMMARY.pdf
+
+      - name: Upload preview PNG
+        uses: actions/upload-artifact@v4
+        with:
+          name: investor-preview-png
+          path: final/preview/INVESTOR_SUMMARY-1.png
+
+      - name: Upload social pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-pack
+          path: social-pack.zip
