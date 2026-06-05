@@ -1,0 +1,42 @@
+<svg width="3000" height="3000" viewBox="0 0 3000 3000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #0A1428 }
+      .gold { fill: #D4AF37 }
+      .white { fill: #F5F5F5 }
+      .headline { font-family: 'Inter', sans-serif; font-size:72px; font-weight:700 }
+      .sub { font-family: 'Source Serif 4', serif; font-size:36px }
+      .small { font-family: 'Source Serif 4', serif; font-size:28px }
+    </style>
+  </defs>
+  <rect class="bg" width="3000" height="3000"/>
+  <!-- Left: Surveillance city (stylized) -->
+  <g transform="translate(200,300)">
+    <rect x="0" y="0" width="1200" height="2400" rx="40" fill="#071024" opacity="0.95" />
+    <!-- Cameras -->
+    <g fill="#2A2A2A" opacity="0.85">
+      <rect x="120" y="120" width="240" height="120" rx="12" />
+      <circle cx="240" cy="190" r="30" fill="#D4AF37" />
+      <rect x="420" y="400" width="180" height="90" rx="10" />
+      <rect x="160" y="900" width="320" height="160" rx="12" />
+    </g>
+    <text x="60" y="220" class="sub" fill="#F5F5F5">Surveillance</text>
+  </g>
+
+  <!-- Right: Seedlings in soil -->
+  <g transform="translate(1600,900)">
+    <rect x="0" y="0" width="900" height="1200" rx="40" fill="#072022" opacity="0.95" />
+    <g transform="translate(120,160)" fill="#2D5016">
+      <path d="M100 400 C 140 200 260 120 320 80 C 380 120 500 200 540 400 Z"/>
+      <circle cx="300" cy="220" r="80" fill="#D4AF37" opacity="0.9"/>
+    </g>
+    <text x="60" y="120" class="sub" fill="#F5F5F5">Hope: Regenerative Food</text>
+  </g>
+
+  <!-- Center head text -->
+  <text x="150" y="2600" class="headline" fill="#F5F5F5">Surveillance. Empty Food. Lost Health.</text>
+  <text x="150" y="2720" class="sub" fill="#D4AF37">Systems designed for control extract life and freedom.</text>
+
+  <!-- Footer -->
+  <text x="150" y="2880" class="small" fill="#F5F5F5">EVOLVE-LIBERTY — github.com/alkenyon84-afk/Evolve-Liberty</text>
+</svg>
