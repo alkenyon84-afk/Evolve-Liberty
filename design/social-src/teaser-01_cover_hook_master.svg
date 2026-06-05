@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="3000" height="2000" viewBox="0 0 3000 2000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@700&display=swap');
+      .bg{fill:#0A1428}
+      .gold{fill:#D4AF37}
+      .white{fill:#F5F5F5}
+      .headline{font-family: 'Inter', sans-serif; font-size:140px; font-weight:700}
+      .sub{font-family: 'Source Serif 4', serif; font-size:48px}
+      .cta{font-family: 'Inter', sans-serif; font-size:36px}
+      .small{font-family: 'Source Serif 4', serif; font-size:28px}
+    </style>
+  </defs>
+  <rect class="bg" width="3000" height="2000"/>
+  <!-- Torch emblem (simple) -->
+  <g transform="translate(1500,420)">
+    <circle cx="0" cy="0" r="220" fill="#D4AF37" opacity="0.12"/>
+    <g transform="translate(-120,20)">
+      <path d="M150 0 C 140 -80 20 -130 0 -200 C -20 -130 -140 -80 -150 0 C -120 20 120 20 150 0 Z" fill="#D4AF37" opacity="0.95"/>
+    </g>
+    <g transform="translate(0,60)">
+      <circle cx="0" cy="0" r="80" fill="#FF6600" />
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="150" y="1500" class="headline" fill="#F5F5F5">EVOLVE-LIBERTY</text>
+  <text x="150" y="1610" class="sub" fill="#D4AF37">Sovereignty. Privacy. Regeneration.</text>
+  <rect x="150" y="1700" width="420" height="80" rx="8" fill="#D4AF37" opacity="0.95"/>
+  <text x="170" y="1755" class="cta" fill="#0A1428">Read the Constitution & Join the Pilot</text>
+
+  <!-- Decorative nodes -->
+  <g opacity="0.9" transform="translate(2400,350)">
+    <circle cx="0" cy="0" r="12" fill="#FF6600" />
+    <circle cx="120" cy="80" r="10" fill="#6A0572" />
+    <circle cx="-120" cy="120" r="8" fill="#2D5016" />
+    <line x1="0" y1="0" x2="120" y2="80" stroke="#D4AF37" stroke-width="3" stroke-opacity="0.4" />
+    <line x1="0" y1="0" x2="-120" y2="120" stroke="#D4AF37" stroke-width="3" stroke-opacity="0.3" />
+  </g>
+
+  <!-- Footer -->
+  <text x="150" y="1900" class="small" fill="#F5F5F5">github.com/alkenyon84-afk/Evolve-Liberty</text>
+</svg>
