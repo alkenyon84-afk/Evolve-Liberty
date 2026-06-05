@@ -1,0 +1,41 @@
+<svg width="3000" height="1200" viewBox="0 0 3000 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg{fill:#0A1428}
+      .blue{fill:#0A1428}
+      .orange{fill:#FF6600}
+      .green{fill:#2D5016}
+      .purple{fill:#6A0572}
+      .gold{fill:#D4AF37}
+      .white{fill:#F5F5F5}
+      .h{font-family:Inter, sans-serif; font-size:64px; font-weight:700}
+      .s{font-family:Source Serif 4, serif; font-size:28px}
+    </style>
+  </defs>
+  <rect class="bg" width="3000" height="1200"/>
+  <!-- Layer bands -->
+  <g transform="translate(120,120)">
+    <rect x="0" y="0" width="2600" height="200" rx="20" fill="#0A1428" stroke="#1A2A3A" />
+    <text x="40" y="130" class="h" fill="#D4AF37">Privacy + Connectivity + Regeneration</text>
+    <g transform="translate(40,220)">
+      <g>
+        <circle cx="60" cy="70" r="36" fill="#0A1428" stroke="#FF6600" stroke-width="8"/>
+        <text x="120" y="80" class="s" fill="#F5F5F5">Encrypted Mesh Network</text>
+      </g>
+      <g transform="translate(0,120)">
+        <circle cx="60" cy="70" r="36" fill="#0A1428" stroke="#FF6600" stroke-width="8"/>
+        <text x="120" y="80" class="s" fill="#F5F5F5">Monero & EVO Payments</text>
+      </g>
+      <g transform="translate(0,240)">
+        <circle cx="60" cy="70" r="36" fill="#0A1428" stroke="#2D5016" stroke-width="8"/>
+        <text x="120" y="80" class="s" fill="#F5F5F5">Regenerative Farms & Herbal Medicine</text>
+      </g>
+      <g transform="translate(0,360)">
+        <circle cx="60" cy="70" r="36" fill="#0A1428" stroke="#6A0572" stroke-width="8"/>
+        <text x="120" y="80" class="s" fill="#F5F5F5">AI Optimization Agents</text>
+      </g>
+    </g>
+  </g>
+  <text x="120" y="1000" class="s" fill="#F5F5F5">Encrypted mesh • Monero & EVO payments • Regenerative farms & herbal medicine</text>
+  <text x="120" y="1040" class="s" fill="#D4AF37">www.github.com/alkenyon84-afk/Evolve-Liberty</text>
+</svg>
